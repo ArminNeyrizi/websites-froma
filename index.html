@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوت‌کمپ فروش و بازاریابی | فروما</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-main">فروما</span>
+                    <span class="logo-tag">بوت‌کمپ</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">چرا فروما</a></li>
+                    <li><a href="#syllabus">سرفصل‌ها</a></li>
+                    <li><a href="#funnel">قیف فروش</a></li>
+                    <li><a href="#pricing">شهریه</a></li>
+                    <li><a href="#faq">سوالات</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-ghost" id="webinarNavBtn">وبینار رایگان</button>
+                    <button class="btn-gold" id="registerNavBtn">ثبت‌نام</button>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="منو">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#features">چرا فروما</a></li>
+            <li><a href="#syllabus">سرفصل‌ها</a></li>
+            <li><a href="#funnel">قیف فروش</a></li>
+            <li><a href="#pricing">شهریه</a></li>
+            <li><a href="#faq">سوالات</a></li>
+        </ul>
+        <div class="mobile-actions">
+            <button class="btn-ghost" id="webinarMobileBtn">وبینار رایگان</button>
+            <button class="btn-gold" id="registerMobileBtn">ثبت‌نام</button>
+        </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-grid-lines"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-body">
+                <div class="hero-pill animate-in" data-delay="0">
+                    <span class="pill-dot"></span>
+                    🔥 دوره عملی و پروژه‌محور · ۸ هفته فشرده
+                </div>
+
+                <h1 class="hero-title animate-in" data-delay="1">
+                    <span class="title-line">بوت‌کمپ</span>
+                    <span class="title-line gold">فروش و بازاریابی</span>
+                </h1>
+
+                <p class="hero-desc animate-in" data-delay="2">
+                    در ۸ هفته یاد می‌گیرید چطور برای یک کسب‌وکار واقعی، سیستم جذب مشتری و فروش طراحی کنید.
+                    از صفر تا اجرای کمپین فروش، تولید لید، مذاکره و بستن قرارداد.
+                </p>
+
+                <div class="hero-badges animate-in" data-delay="3">
+                    <span>✅ تمرین عملی</span>
+                    <span>🎯 پروژه واقعی</span>
+                    <span>📄 ساخت رزومه</span>
+                    <span>🏆 پورتفولیوی حرفه‌ای</span>
+                </div>
+
+                <div class="hero-cta animate-in" data-delay="4">
+                    <button class="btn-gold btn-large" id="heroRegisterBtn">
+                        <span>شروع مسیر شغلی</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <button class="btn-outline-hero btn-large" id="webinarHeroBtn">شرکت در وبینار رایگان</button>
+                </div>
+
+                <div class="hero-stats animate-in" data-delay="5">
+                    <div class="stat-item">
+                        <div class="stat-num" data-target="200">۰</div>
+                        <div class="stat-label">دانشجوی فارغ‌التحصیل</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-target="92">۰</div>
+                        <div class="stat-label">درصد رضایت</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-target="8">۰</div>
+                        <div class="stat-label">هفته فشرده</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-target="10">۰</div>
+                        <div class="stat-label">خروجی ملموس</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <div class="scroll-line"></div>
+            <span>اسکرول کنید</span>
+        </div>
+    </header>
+
+    <!-- ===== TICKER ===== -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span>فروش حرفه‌ای</span><span>·</span>
+            <span>دیجیتال مارکتینگ</span><span>·</span>
+            <span>قیف فروش</span><span>·</span>
+            <span>کمپین‌سازی</span><span>·</span>
+            <span>مذاکره و بستن فروش</span><span>·</span>
+            <span>تولید لید</span><span>·</span>
+            <span>تحلیل رقبا</span><span>·</span>
+            <span>CRM</span><span>·</span>
+            <span>کپی‌رایتینگ</span><span>·</span>
+            <span>پرسونای مشتری</span><span>·</span>
+            <span>فروش حرفه‌ای</span><span>·</span>
+            <span>دیجیتال مارکتینگ</span><span>·</span>
+            <span>قیف فروش</span><span>·</span>
+            <span>کمپین‌سازی</span><span>·</span>
+            <span>مذاکره و بستن فروش</span><span>·</span>
+            <span>تولید لید</span><span>·</span>
+            <span>تحلیل رقبا</span><span>·</span>
+            <span>CRM</span><span>·</span>
+            <span>کپی‌رایتینگ</span><span>·</span>
+            <span>پرسونای مشتری</span><span>·</span>
+        </div>
+    </div>
+
+    <!-- ===== FOR WHO ===== -->
+    <section class="for-who-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">برای چه کسانی؟</div>
+                <h2 class="section-title">این دوره <span class="gold">مناسب شماست</span> اگر...</h2>
+            </div>
+            <div class="for-who-grid">
+                <div class="who-card reveal">
+                    <div class="who-icon">🎓</div>
+                    <h3>مبتدی و جویای کار</h3>
+                    <p>دانشجو، فارغ‌التحصیل یا کسی که می‌خواهید وارد بازار کار فروش یا دیجیتال مارکتینگ شوید و سریع یاد بگیرید.</p>
+                </div>
+                <div class="who-card reveal">
+                    <div class="who-icon">💼</div>
+                    <h3>صاحب کسب‌وکار</h3>
+                    <p>می‌خواهید سیستم فروش کسب‌وکارتان را حرفه‌ای کنید، مشتری بیشتری جذب کنید و درآمد پایدار بسازید.</p>
+                </div>
+                <div class="who-card reveal">
+                    <div class="who-icon">📈</div>
+                    <h3>حرفه ای</h3>
+                    <p>می‌خواهید مهارت‌هایتان را ارتقا دهید، ابزارهای مدرن یاد بگیرید و در شغلتان پیشرفت کنید.</p>
+                </div>
+                <div class="who-card reveal">
+                    <div class="who-icon">🚀</div>
+                    <h3>فریلنسر</h3>
+                    <p>به عنوان فریلنسر می‌خواهید مهارت فروش خدماتتان را بهبود دهید و مشتری‌های بیشتری بگیرید.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">چرا فروما؟</div>
+                <h2 class="section-title">تفاوت ما با <span class="gold">بقیه دوره‌ها</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۱</div>
+                    <div class="feature-icon-wrap">📊</div>
+                    <h3>خروجی‌های ملموس</h3>
+                    <p>پرسونای مشتری، تحلیل رقبا، قیف فروش، اسکریپت، تقویم محتوایی و داشبورد KPI — نه فقط آموزش نظری.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۲</div>
+                    <div class="feature-icon-wrap">🏗️</div>
+                    <h3>پروژه واقعی</h3>
+                    <p>روی یک کسب‌وکار واقعی کار می‌کنید. بعد از دوره، پلن فروش و مارکتینگ کامل دارید که اجرا می‌شود.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۳</div>
+                    <div class="feature-icon-wrap">🎯</div>
+                    <h3>مربی‌های باتجربه</h3>
+                    <p>مدرسانی که در فروش و بازاریابی واقعی فعال‌اند، نه فقط نظریه‌پرداز. یاد می‌گیرید چیزی که کار می‌کند.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۴</div>
+                    <div class="feature-icon-wrap">🤝</div>
+                    <h3>شبکه‌سازی حرفه‌ای</h3>
+                    <p>با هم‌دوره‌ای‌هایتان ارتباط بسازید. شبکه‌ای از متخصصان فروش که می‌توانند در مسیر شغلی کمکتان کنند.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۵</div>
+                    <div class="feature-icon-wrap">📜</div>
+                    <h3>پورتفولیوی حرفه‌ای</h3>
+                    <p>در طول دوره پروژه‌ها و خروجی‌های واقعی می‌سازید که می‌توانید در رزومه، لینکدین و نمونه‌کارهای خود ارائه کنید.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-num">۰۶</div>
+                    <div class="feature-icon-wrap">🔄</div>
+                    <h3>آنلاین و حضوری</h3>
+                    <p>امکان شرکت هم آنلاین هم حضوری. ضبط جلسات برای مرور دوباره. انعطاف برای زندگی شلوغ شما.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SYLLABUS ===== -->
+    <section class="syllabus-section" id="syllabus">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">برنامه دوره</div>
+                <h2 class="section-title">سرفصل‌های <span class="gold">۸ هفته‌ای</span></h2>
+                <p class="section-desc">هر هفته روی یک مهارت کلیدی تمرکز می‌کنیم و با تمرین عملی آن را تثبیت می‌کنیم.</p>
+            </div>
+            <div class="syllabus-timeline">
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۱</div>
+                    <div class="week-content">
+                        <h3>مبانی فروش و بازاریابی</h3>
+                        <p>تفاوت فروش/بازاریابی، پرسونای مشتری، Value Proposition، ذهنیت فروشنده حرفه‌ای</p>
+                        <div class="week-tags">
+                            <span>پرسونا</span><span>Value Prop</span><span>ذهنیت فروش</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۲</div>
+                    <div class="week-content">
+                        <h3>تحقیقات بازار و شناخت مشتری</h3>
+                        <p>تحلیل رقبا، مصاحبه با مشتری، کانال‌های فروش، درک بازار هدف</p>
+                        <div class="week-tags">
+                            <span>تحلیل رقبا</span><span>مصاحبه</span><span>بازار هدف</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۳</div>
+                    <div class="week-content">
+                        <h3>قیف فروش و مسیر مشتری</h3>
+                        <p>Customer Journey، تبدیل مخاطب سرد به مشتری، طراحی مراحل قیف</p>
+                        <div class="week-tags">
+                            <span>Customer Journey</span><span>قیف فروش</span><span>تبدیل لید</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۴</div>
+                    <div class="week-content">
+                        <h3>بازاریابی دیجیتال و تولید لید</h3>
+                        <p>اینستاگرام، لینکدین، لندینگ پیج، Lead Magnet، تبلیغات هدفمند</p>
+                        <div class="week-tags">
+                            <span>اینستاگرام</span><span>لینکدین</span><span>Lead Magnet</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۵</div>
+                    <div class="week-content">
+                        <h3>مهارت فروش و مذاکره</h3>
+                        <p>نیازسنجی، تکنیک‌های بستن فروش، رسیدگی به اعتراضات مشتری</p>
+                        <div class="week-tags">
+                            <span>مذاکره</span><span>بستن فروش</span><span>اعتراضات</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۶</div>
+                    <div class="week-content">
+                        <h3>فروش تلفنی، حضوری و آنلاین</h3>
+                        <p>اسکریپت فروش، CRM ساده، پیگیری هوشمند بدون مزاحمت</p>
+                        <div class="week-tags">
+                            <span>اسکریپت</span><span>CRM</span><span>پیگیری</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge">هفته ۷</div>
+                    <div class="week-content">
+                        <h3>کمپین فروش و پروموشن</h3>
+                        <p>آفرنویسی، کپی‌رایتینگ، اجرای کمپین، شاخص‌های موفقیت</p>
+                        <div class="week-tags">
+                            <span>کمپین</span><span>کپی‌رایتینگ</span><span>KPI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="week-item reveal">
+                    <div class="week-badge week-final">هفته ۸</div>
+                    <div class="week-content">
+                        <h3>پروژه نهایی و ورود به بازارکار</h3>
+                        <p>برنامه ۹۰ روزه، ساخت رزومه، پورتفولیو حرفه‌ای، مسیر شغلی</p>
+                        <div class="week-tags">
+                            <span>پروژه نهایی</span><span>رزومه</span><span>پورتفولیو</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== OUTPUTS ===== -->
+    <section class="outputs-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">خروجی دوره</div>
+                <h2 class="section-title">چی <span class="gold">می‌سازید</span>؟</h2>
+                <p class="section-desc">در پایان دوره این مدارک و ابزارها رو در دست دارید</p>
+            </div>
+            <div class="outputs-grid">
+                <div class="output-item reveal">
+                    <div class="output-icon">👤</div>
+                    <div>پرسونای مشتری</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">🔍</div>
+                    <div>تحلیل رقبا</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">📐</div>
+                    <div>قیف فروش</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">📝</div>
+                    <div>اسکریپت فروش</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">📅</div>
+                    <div>تقویم محتوایی</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">🎯</div>
+                    <div>کمپین جذب لید</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">🛒</div>
+                    <div>کمپین فروش</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">🗓️</div>
+                    <div>برنامه ۹۰ روزه</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">📊</div>
+                    <div>داشبورد KPI</div>
+                </div>
+                <div class="output-item reveal">
+                    <div class="output-icon">🏆</div>
+                    <div>پروژه نهایی</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FUNNEL ===== -->
+    <section class="funnel-section" id="funnel">
+        <div class="container">
+            <div class="section-header light">
+                <div class="section-tag gold-tag">قیف فروش ما</div>
+                <h2 class="section-title light">مسیر <span class="gold">آشنایی تا ثبت‌نام</span></h2>
+                <p class="section-desc light">می‌خواهیم همان چیزی را که در دوره یاد می‌دهیم، خودمان هم اجرا کنیم.</p>
+            </div>
+            <div class="funnel-steps">
+                <div class="funnel-step reveal">
+                    <div class="step-circle">۱</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <h3>جذب مخاطب با محتوا</h3>
+                        <ul>
+                            <li>۵ اشتباه رایج در فروش</li>
+                            <li>چرا تبلیغات می‌کنیم ولی مشتری نمی‌آید؟</li>
+                            <li>چطور در دایرکت بفروشیم؟</li>
+                            <li>تفاوت بازاریابی و فروش چیست؟</li>
+                            <li>چطور اولین مشتری را پیدا کنیم؟</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="funnel-step reveal">
+                    <div class="step-circle">۲</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <h3>دریافت فایل‌های رایگان (Lead Magnet)</h3>
+                        <ul>
+                            <li>📋 چک‌لیست طراحی قیف فروش</li>
+                            <li>💬 ۳۰ اسکریپت شروع مکالمه فروش</li>
+                            <li>📆 قالب برنامه بازاریابی ۹۰ روزه</li>
+                            <li>📊 فایل اکسل مدیریت لیدها</li>
+                            <li>🔍 چک‌لیست تحلیل رقبا</li>
+                        </ul>
+                        <button class="btn-gold-sm" id="funnelLeadBtn">دریافت رایگان</button>
+                    </div>
+                </div>
+                <div class="funnel-step reveal">
+                    <div class="step-circle">۳</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <h3>وبینار فروش رایگان</h3>
+                        <p class="webinar-headline">«چطور در ۹۰ روز سیستم جذب مشتری و فروش بسازیم؟»</p>
+                        <ul>
+                            <li>مشکل اصلی بازار فروش ایران</li>
+                            <li>چرا اکثر کسب‌وکارها فروش پایدار ندارند</li>
+                            <li>نقشه راه ورود به فروش و بازاریابی</li>
+                            <li>معرفی بوت‌کمپ و پیشنهاد ویژه</li>
+                        </ul>
+                        <button class="btn-gold-sm" id="funnelWebinarBtn">ثبت‌نام وبینار</button>
+                    </div>
+                </div>
+                <div class="funnel-step reveal">
+                    <div class="step-circle last">۴</div>
+                    <div class="step-card">
+                        <h3>تماس مشاوره رایگان</h3>
+                        <button class="btn-gold btn-large" id="funnelConsultBtn">رزرو مشاوره رایگان ←</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CHANNELS ===== -->
+    <section class="channels-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">کانال‌ها</div>
+                <h2 class="section-title">کانال‌های <span class="gold">جذب مشتری</span></h2>
+            </div>
+            <div class="channels-grid">
+                <div class="channel-item reveal"><span>📱</span>اینستاگرام</div>
+                <div class="channel-item reveal"><span>💼</span>لینکدین</div>
+                <div class="channel-item reveal"><span>🎓</span>وبینار رایگان</div>
+                <div class="channel-item reveal"><span>🛠️</span>ورکشاپ کم‌هزینه</div>
+                <div class="channel-item reveal"><span>🤝</span>همکاری با آموزشگاه‌ها</div>
+                <div class="channel-item reveal"><span>🚀</span>شتاب‌دهنده‌ها</div>
+                <div class="channel-item reveal"><span>🎯</span>تبلیغات هدفمند</div>
+                <div class="channel-item reveal"><span>⭐</span>معرفی دانشجویان</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">شهریه</div>
+                <h2 class="section-title">مدل‌های <span class="gold">شرکت در دوره</span></h2>
+                <p class="section-desc">دو مکان و مدل قیمت‌گذاری متفاوت برای راحتی شما</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <div class="pricing-tag">دوره های سازمانی</div>
+                    <div class="pricing-schedule">
+                        <div class="schedule-row">
+                            <span class="day-label">روزها</span>
+                            <span>شنبه و چهارشنبه</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="day-label">پارت اول</span>
+                            <span>۱۵:۰۰ تا ۱۶:۳۰</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="day-label">پارت دوم</span>
+                            <span>۱۶:۴۵ تا ۱۸:۱۵</span>
+                        </div>
+                    </div>
+                    <div class="pricing-note">برای اطلاع از قیمت با ما تماس بگیرید</div>
+                    <button class="btn-outline-dark">تماس با ما  </button>
+                </div>
+
+                <div class="pricing-card featured reveal">
+                    <div class="pricing-popular">پیشنهاد ویژه</div>
+                    <div class="pricing-tag">بوتکمپ</div>
+                    <div class="pricing-schedule">
+                        <div class="schedule-row">
+                            <span class="day-label">روزها</span>
+                            <span>یکشنبه و سه‌شنبه</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="day-label">پارت اول</span>
+                            <span>۱۵:۰۰ تا ۱۶:۳۰</span>
+                        </div>
+                        <div class="schedule-row">
+                            <span class="day-label">پارت دوم</span>
+                            <span>۱۶:۴۵ تا ۱۸:۱۵</span>
+                        </div>
+                    </div>
+                    <div class="pricing-prices">
+                        <div class="price-row">
+                            <div>
+                                <div class="price-type">EarlyBird</div>
+                                <div class="price-sub">ثبت‌نام زودهنگام</div>
+                            </div>
+                            <div class="price-amount">۲.۲ میلیون / ماهانه</div>
+                        </div>
+                        <div class="price-row">
+                            <div>
+                                <div class="price-type">Membership</div>
+                                <div class="price-sub">قیمت عادی</div>
+                            </div>
+                            <div class="price-amount">۲.۸ میلیون / ماهانه</div>
+                        </div>
+                    </div>
+                    <button class="btn-gold btn-large" id="pricingRegisterBtn">ثبت‌نام در فروما ←</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">نظرات</div>
+                <h2 class="section-title">دانشجویان <span class="gold">چه می‌گویند؟</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«بعد از این دوره تونستم اولین مشتری بزرگم رو بگیرم. اسکریپت‌های فروش که یاد گرفتم واقعاً کار می‌کنند.»</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ر</div>
+                        <div>
+                            <div class="author-name">رضا محمدی</div>
+                            <div class="author-role">فریلنسر مارکتینگ</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«کسب‌وکارم رو داشتم. اما نمی‌دونستم چطور مشتری جذب کنم. بعد از دوره سیستم فروشم رو کامل بازطراحی کردم.»</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ن</div>
+                        <div>
+                            <div class="author-name">نیلوفر احمدی</div>
+                            <div class="author-role">صاحب کسب‌وکار</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«به عنوان یه فارغ‌التحصیل که نمی‌دونستم از کجا شروع کنم، این دوره جهت مسیر شغلیم رو مشخص کرد.»</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ع</div>
+                        <div>
+                            <div class="author-name">علی کریمی</div>
+                            <div class="author-role">کارشناس فروش</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">سوالات متداول</div>
+                <h2 class="section-title">سوال <span class="gold">دارید؟</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>آیا نیاز به سابقه قبلی در فروش دارم؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">خیر. این دوره از صفر طراحی شده. اگر هیچ تجربه‌ای هم ندارید، در پایان دوره یک سیستم فروش کامل می‌سازید.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>دوره آنلاین است یا حضوری؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">هر دو! می‌توانید حضوری شرکت کنید یا آنلاین. جلسات ضبط می‌شوند برای مرور دوباره.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>پروژه واقعی به چه معناست؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">در طول دوره روی یک کسب‌وکار واقعی (خودتان یا کسب‌وکار شریک) کار می‌کنید. خروجی‌ها مستقیماً در رزومه و پورتفولیوتان استفاده می‌شوند.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>تفاوت EarlyBird و Membership چیست؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">EarlyBird تخفیف ثبت‌نام زودهنگام است. محتوای دوره یکسان است. فقط قیمت متفاوت است. پیشنهاد می‌کنیم زود ثبت‌نام کنید چون ظرفیت محدود است.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>آیا پشتیبانی بعد از دوره هم ادامه دارد؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-a">بله. دسترسی به گروه دانش‌آموختگان، جلسات Q&A ماهانه و منابع آپدیت‌شده برای شما فراهم است.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta">
+        <div class="cta-bg">
+            <div class="cta-orb"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <div class="section-tag gold-tag">همین الان شروع کن</div>
+                <h2>مسیر شغلی‌ات را <span class="gold">امروز</span> شروع کن</h2>
+                <p>ظرفیت محدود — همراه با پروژه واقعی و تضمین عملی شدن مهارت‌ها</p>
+                <div class="cta-buttons">
+                    <button class="btn-gold btn-xl" id="finalCtaBtn">ثبت‌نام در بوت‌کمپ ←</button>
+                    <button class="btn-ghost-light" id="finalWebinarBtn">ابتدا وبینار رایگان را ببینم</button>
+                </div>
+                <div class="cta-trust">
+                    <span> برندینگ </span>
+                    <span> پروژه واقعی </span>
+                    <span> پشتیبانی </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-main">فروما</span>
+                        <span class="logo-tag">بوت‌کمپ</span>
+                    </div>
+                    <p>بوت‌کمپ تخصصی فروش و بازاریابی. یاد می‌گیرید، می‌سازید، اجرا می‌کنید.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>لینک‌های سریع</h4>
+                    <ul>
+                        <li><a href="#features">چرا فروما</a></li>
+                        <li><a href="#syllabus">سرفصل‌ها</a></li>
+                        <li><a href="#pricing">شهریه</a></li>
+                        <li><a href="#faq">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>دوره</h4>
+                    <ul>
+                        <li><a href="#funnel">قیف فروش ما</a></li>
+                        <li><a href="#" id="footerWebinarBtn">وبینار رایگان</a></li>
+                        <li><a href="#" id="footerLeadBtn">فایل‌های رایگان</a></li>
+                        <li><a href="#" id="footerConsultBtn">مشاوره رایگان</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>ارتباط با ما</h4>
+                    <p>اینستاگرام: <strong>@froma</strong></p>
+                    <p>لینکدین: <strong>froma</strong></p>
+                    <button class="btn-gold" id="footerRegisterBtn">ثبت‌نام</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۲۰۲۵ بوت‌کمپ فروش و بازاریابی فروما — تمامی حقوق محفوظ است</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
