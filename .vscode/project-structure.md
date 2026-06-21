@@ -5,6 +5,7 @@ This file maintains an up-to-date list of project files and structure.
 ## File Structure
 
 - 📁 `.vscode/`
+  - 📄 `.vscode/project-structure.md` (Markdown)
 - 📁 `assets/`
   - 📁 `assets/fonts/`
     - 📄 `assets/fonts/Kalameh-Black.ttf` (Unknown)
@@ -26,4 +27,4 @@ This file maintains an up-to-date list of project files and structure.
 - 📄 `styles.css` (CSS)
 
 ---
-Last updated: 2026-06-20T15:19:55.524Z
+Last updated: 2026-06-21T04:34:11.905Z
