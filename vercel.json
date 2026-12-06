@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "academy\\.froma\\.ir"
+        }
+      ],
+      "destination": "/academy/index.html"
+    },
+    {
+      "source": "/",
+      "destination": "/crm/index.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/academy/index.html"
+    }
+  ]
+}
