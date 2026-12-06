@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="FromaCRM برای پیگیری سرنخ‌ها، فرصت‌ها و کارهای تیم فروش.">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+    <title>FromaCRM | مدیریت فروش سازمانی فروما</title>
+    <link rel="canonical" href="https://froma.ir/">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/crm/crm.css">
+    <script type="module" src="/crm/portal.mjs"></script>
+</head>
+<body class="crm-page">
+    <a class="crm-skip" href="#content">رفتن به محتوا</a>
+    <header class="crm-header">
+        <div class="container crm-header-inner">
+            <a class="crm-brand" href="/" aria-label="خانه فروما"><span>فروما</span> <bdi>FromaCRM</bdi></a>
+            <nav class="crm-header-nav" aria-label="ناوبری">
+                <a class="crm-header-link" href="https://academy.froma.ir/">آکادمی فروما</a>
+                <a class="crm-header-link" href="#portal">ورود مشتریان</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="crm-hero container" aria-labelledby="crm-title">
+            <div class="crm-intro">
+                <p class="crm-kicker">مدیریت فروش سازمانی</p>
+                <h1 id="crm-title"><bdi>FromaCRM</bdi></h1>
+                <p class="crm-tagline">همهٔ پیگیری‌های تیم فروش، در یک جا.</p>
+                <p class="crm-description">از اولین تماس تا قرارداد، وضعیت هر فرصت و قدم بعدی تیم مشخص است. هر سازمان فضای کاری جداگانه‌ای دارد و ورود در همان فضا انجام می‌شود.</p>
+                <div class="crm-actions">
+                    <a class="crm-button" href="#onboarding">درخواست راه‌اندازی</a>
+                    <a class="crm-button crm-button-secondary" href="#portal">ورود مشتریان</a>
+                </div>
+            </div>
+            <div class="crm-board" aria-label="نمونه‌ای از مراحل پیگیری فرصت">
+                <div class="crm-board-head"><strong>قیف فروش</strong><span>نمونهٔ نمایشی</span></div>
+                <ol>
+                    <li><strong>سرنخ تازه</strong><span>ثبت اطلاعات و تعیین مسئول</span></li>
+                    <li><strong>در حال مذاکره</strong><span>بررسی نیاز و تنظیم پیگیری</span></li>
+                    <li><strong>پیشنهاد ارسال شد</strong><span>ثبت نتیجه و موعد تماس بعدی</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="crm-features container" aria-label="قابلیت‌ها">
+            <article><p class="crm-kicker">۰۱</p><h2>مخاطبان و شرکت‌ها</h2><p>سوابق ارتباط با هر مخاطب را از یک پرونده دنبال کنید.</p></article>
+            <article><p class="crm-kicker">۰۲</p><h2>فرصت‌های فروش</h2><p>مرحله، مسئول و اقدام بعدی فرصت‌ها را مشخص کنید.</p></article>
+            <article><p class="crm-kicker">۰۳</p><h2>کارها و پیگیری‌ها</h2><p>وظایف، تماس‌ها و قرارهای تیم را کنار اطلاعات فروش ببینید.</p></article>
+        </section>
+
+        <section class="crm-onboarding container" id="onboarding" aria-labelledby="onboarding-title">
+            <div>
+                <p class="crm-kicker">راه‌اندازی برای سازمان‌ها</p>
+                <h2 id="onboarding-title">از فرایند فروش خودتان شروع کنید</h2>
+                <p>ابتدا مسیر فروش و نیاز تیم را مرور می‌کنیم؛ سپس فضای کاری جداگانه و دسترسی اعضا برای راه‌اندازی آماده می‌شود.</p>
+            </div>
+            <a class="crm-button" href="tel:+989021354107">تماس با فروما</a>
+        </section>
+
+        <section class="crm-portal container" id="portal" aria-labelledby="portal-title">
+            <div class="crm-portal-card">
+                <div>
+                    <p class="crm-kicker">فضای مشتریان</p>
+                    <h2 id="portal-title">ورود به فضای سازمانی</h2>
+                    <p>فروما در این صفحه رمز عبور نمی‌گیرد. پس از انتخاب فضای کاری، در سایت خودِ سازمان وارد شوید.</p>
+                </div>
+                <div class="crm-portal-controls">
+                    <p id="portal-status" role="status" aria-live="polite">ورود فقط پس از فعال‌سازی فضای کاری سازمان امکان‌پذیر است.</p>
+                    <div id="portal-picker" hidden>
+                        <label for="workspace">فضای کاری</label>
+                        <select id="workspace" aria-describedby="portal-status">
+                            <option value="" selected disabled>فضای کاری خود را انتخاب کنید</option>
+                        </select>
+                        <p id="workspace-host" dir="ltr" hidden></p>
+                        <a class="crm-button" id="portal-link" rel="noreferrer" hidden>بازکردن فضای کاری</a>
+                    </div>
+                    <noscript><p>برای دیدن فهرست فضاها جاوااسکریپت را فعال کنید یا از لینک مستقیم سازمان خود استفاده کنید.</p></noscript>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="crm-footer container"><a href="https://academy.froma.ir/">آکادمی فروما</a><span><bdi>FromaCRM</bdi> بر پایهٔ <a href="https://www.espocrm.com/" rel="noreferrer"><bdi>EspoCRM</bdi></a></span></footer>
+</body>
+</html>
